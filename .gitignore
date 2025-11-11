@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+.env/
+ENV/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE/project files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+logs/
+checkpoints/
